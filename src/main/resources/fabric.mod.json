@@ -3,13 +3,13 @@
 	"id": "mc-124195-fix",
 	"version": "${version}",
 	"name": "MC-124195-fix",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "fixes mc-124195, in which the left hand swing animation does not perfectly mirror right hand",
 	"authors": [
-		"Me!"
+		"DerpDerpling, onnowhere on mojira bug tracker"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/DerpDerpling/mc-124195-fix",
+		"sources": "https://bugs.mojang.com/browse/MC/issues/MC-124195"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/mc-124195-fix/icon.png",
@@ -23,7 +23,6 @@
 		]
 	},
 	"mixins": [
-		"mc-124195-fix.mixins.json",
 		{
 			"config": "mc-124195-fix.client.mixins.json",
 			"environment": "client"
